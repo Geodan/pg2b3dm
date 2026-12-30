@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>Wkb2Gltf</RootNamespace>
     <AssemblyName>wkb2gltf</AssemblyName>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
@@ -17,7 +17,6 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="SharpGLTF.Ext.3DTiles" Version="1.0.7" />
     <PackageReference Include="SharpGLTF.Toolkit" Version="1.0.7" />
-    <PackageReference Include="System.Drawing.Primitives" Version="4.3.0" />
     <PackageReference Include="Wkx" Version="0.5.1" />
   </ItemGroup>
 </Project>
