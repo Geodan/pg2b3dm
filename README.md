@@ -191,9 +191,9 @@ $ pg2b3dm
 
 ### .NET tool
 
-As alternative use .NET 8.0 SDK to install the tool:
+As alternative use .NET 10.0 SDK to install the tool:
 
-Prerequisite: .NET 8.0 SDK is installed https://dotnet.microsoft.com/download/dotnet/8.0
+Prerequisite: .NET 10.0 SDK is installed https://dotnet.microsoft.com/download/dotnet/10.0
 
 ```
 $ dotnet tool install -g pg2b3dm
@@ -411,9 +411,9 @@ $ docker run -v $(pwd)/output:/app/output -it geodan/pg2b3dm --connection "Host=
 
 ## Run from source
 
-Requirement: Install .NET 8.0 SDK
+Requirement: Install .NET 10.0 SDK
 
-https://dotnet.microsoft.com/download/dotnet/8.0
+https://dotnet.microsoft.com/download/dotnet/10.0
 
 Installation guide see https://docs.microsoft.com/en-us/dotnet/core/install/
 
@@ -431,7 +431,7 @@ To create an self-contained executable '~/bin/pg2b3dm' for Linux:
 $ git clone https://github.com/Geodan/pg2b3dm.git
 $ cd pg2b3dm/src/pg2b3dm
 $ dotnet publish -c Release -r linux-x64 /p:PublishSingleFile=true
-$ cp ./bin/Release/net8.0/linux-x64/publish/pg2b3dm ~/bin
+$ cp ./bin/Release/net10.0/linux-x64/publish/pg2b3dm ~/bin
 $ ~/bin/pg2b3dm
 ```
 
