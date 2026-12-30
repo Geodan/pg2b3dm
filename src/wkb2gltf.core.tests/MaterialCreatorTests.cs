@@ -23,6 +23,24 @@ public class MaterialCreatorTests
     }
 
     [Test]
+    public void TextureMaterialIsNotMetallic()
+    {
+        var material = MaterialCreator.CreateTextureMaterial([]);
+
+        var metallicFactor = material.Channels
+            .SelectMany(channel => channel.Parameters)
+            .Single(parameter => parameter.Key == KnownProperty.MetallicFactor)
+            .Value;
+        var roughnessFactor = material.Channels
+            .SelectMany(channel => channel.Parameters)
+            .Single(parameter => parameter.Key == KnownProperty.RoughnessFactor)
+            .Value;
+
+        Assert.That((float)metallicFactor, Is.EqualTo(0f));
+        Assert.That((float)roughnessFactor, Is.EqualTo(1f));
+    }
+
+    [Test]
     public void MetallicRoughnessBaseColorTest()
     {
         // arrange

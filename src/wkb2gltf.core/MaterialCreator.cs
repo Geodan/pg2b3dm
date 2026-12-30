@@ -12,6 +12,7 @@ public class MaterialCreator
             WithDoubleSide(defaultDoubleSided).
             WithAlpha(defaultAlphaMode, alphaCutoff).
             WithMetallicRoughnessShader();
+        material.WithMetallicRoughness(0, 1);
         material.WithBaseColor(imageData);
         return material;
     }
